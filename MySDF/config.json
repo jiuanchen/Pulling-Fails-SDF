@@ -1,0 +1,32 @@
+{
+    "optimizer": {
+      "betas": [0.9, 0.999],
+      "learning_rate": 0.001
+    },
+    "training": {
+      "maxiter": 2000,
+      "batch_size": 5000,
+      "warm_up_end": 200
+    },
+    "logging": {
+      "save_freq": 100,
+      "report_freq": 100,
+      "val_freq": 100
+    },
+    "evaluation": {
+      "eval_num_points": 10000
+    },
+    "loss_coefficients": {
+      "labmda_scc": 0.01,
+      "labmda_adl": 0.01,
+      "labmda_non_mfd": 100,
+      "labmda_mfd": 0.4
+    },
+    "state": {
+      "iter_step": 0,
+      "mode": "train"
+    },
+    "misc": {
+      "cube_threshold": 0
+    }
+  }

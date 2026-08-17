@@ -1,0 +1,9 @@
+[project]
+name = "whenpullingfails"
+version = "0.1.0"
+description = "SDF-based 3D reconstruction from sparse slices."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["MySDF", "utils"]

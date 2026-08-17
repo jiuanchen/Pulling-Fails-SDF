@@ -1,0 +1,16 @@
+torch
+numpy
+matplotlib
+open3d
+trimesh
+scikit-image
+imageio
+shapely
+scipy
+pandas
+scikit-learn
+tqdm
+PyMCubes
+opencv-python
+PyYAML
+ninja
